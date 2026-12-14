@@ -1,0 +1,6 @@
+dist/apk-*/build/
+dist/apk-*/app/build/
+dist/apk-*/app/src/main/assets/
+dist/apk-*/.debug.keystore
+*.idsig
+__pycache__/

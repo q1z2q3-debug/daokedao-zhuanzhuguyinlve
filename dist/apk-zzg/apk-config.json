@@ -1,0 +1,68 @@
+{
+ "slug": "zzg",
+ "out": "daokedao-zhuanzhuguyinlve",
+ "package": "com.runze.daokedaozzg",
+ "app_name": "道可道之轉注古音略",
+ "version_code": 1001,
+ "version_name": "0.1.0",
+ "docs": "docs",
+ "entry": "index.html",
+ "copy_files": [
+  "index.html",
+  "intro.html",
+  "mulu.html",
+  "daihu.html"
+ ],
+ "copy_dirs": [
+  [
+   "k",
+   []
+  ],
+  [
+   "assets",
+   []
+  ]
+ ],
+ "site_prefixes": [
+  "https://q1z2q3-debug.github.io/daokedao-zhuanzhuguyinlve/",
+  "https://q1z2q3-debug.github.io/daokedao-zhuanzhuguyinlve",
+  "/daokedao-zhuanzhuguyinlve/"
+ ],
+ "bare_index_fix": true,
+ "strip_blocks": [
+  [
+   "<!-- apk-dl:start -->",
+   "<!-- apk-dl:end -->"
+  ]
+ ],
+ "strip_hrefs": [
+  "sitemap.xml",
+  "robots.txt",
+  "manifest.webmanifest",
+  "og.png",
+  "apple-touch-icon.png"
+ ],
+ "strip_link_regex": [
+  "fonts/css2"
+ ],
+ "font": {
+  "family": "Noto Serif SC",
+  "weights": {
+   "400": [
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+    2
+   ],
+   "700": [
+    "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
+    2
+   ]
+  }
+ },
+ "downscale_images": [
+  {
+   "dir": "assets/fig1",
+   "max_width": 1000,
+   "quality": 85
+  }
+ ]
+}
