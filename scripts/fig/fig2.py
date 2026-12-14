@@ -20,7 +20,15 @@ def wrap(s,w=22):
             out.append(line); line=''
         line+=tok
     if line: out.append(line)
-    return out
+    # 行首避頭點：標點不入行首，併入上一行
+    PUNC = '；，。、：？！）」』'
+    i = 1
+    while i < len(out):
+        while out[i] and out[i][0] in PUNC and i > 0:
+            out[i - 1] += out[i][0]
+            out[i] = out[i][1:]
+        i += 1
+    return [l for l in out if l]
 
 def build_svg(d,n):
     s=['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">',
